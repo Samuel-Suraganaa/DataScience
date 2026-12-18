@@ -1,5 +1,3 @@
-!pip install pooch pandas
-
 import pandas as pd
 import urllib.request
 header_url = "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/HEADERS.txt"
@@ -40,7 +38,6 @@ print("Weather data downloaded successfully!")
 
 df.head()
 
-%pip install matplotlib numpy
 import numpy as np
 import matplotlib.pyplot as plt
 
