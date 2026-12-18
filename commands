@@ -1,0 +1,37 @@
+git --version
+
+git init
+
+git clone <url>
+
+git status
+
+git add .
+
+git add filename
+
+git commit -m "message"
+
+git log
+
+git branch
+
+git branch name
+
+git checkout name
+
+git switch name
+
+git push
+
+git pull
+
+git fetch
+
+git merge branch
+
+git diff
+
+git stash
+
+git restore filename
